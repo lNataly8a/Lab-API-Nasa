@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador NASA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Imagen Atronomica del Día en la Nasa</h1>
+
+    <div class="seleccionar-fecha">
+        <label for="date">Seleccionar fecha:</label>
+        <input type="date" id="date" max="">
+        <button id="buscarBTN">Buscar</button>
+    </div>
+
+    <div id="apod-container">
+        <h2 id="apod-title"></h2>
+        <p id="apod-date"></p>
+        <div id="apod-media"></div>
+        <p id="apod-explanation"></p>
+        <button id="FavoritosBTN">Guardar en favoritos</button>
+    </div>
+
+<h2>Favoritos</h2>
+<div id="favoritos-lista"></div>
+
+    <script src="./node_modules/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
